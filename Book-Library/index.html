@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 My Book Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 My Book Library</h1>
+    <input type="text" id="searchInput" placeholder="🔍 Search by title or author...">
+  </header>
+
+  <section class="add-book">
+    <h2>Add a New Book</h2>
+    <form id="bookForm">
+      <input type="text" id="title" placeholder="Book Title" required>
+      <input type="text" id="author" placeholder="Author Name" required>
+      <button type="submit">Add Book</button>
+    </form>
+  </section>
+
+  <section class="book-list">
+    <h2>All Books</h2>
+    <ul id="bookContainer"></ul>
+  </section>
+
+  <footer>
+    <p>✨ Created by Angel using HTML, CSS, and JS ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
